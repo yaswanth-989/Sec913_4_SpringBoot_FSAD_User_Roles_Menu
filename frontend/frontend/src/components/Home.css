@@ -1,0 +1,411 @@
+.home{
+    margin: 0;
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    grid-template-rows: 50px calc(100% - 72px) 20px;
+}
+.home .home-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border-color);
+}
+.home .home-header img{
+    width: 120px;
+    height: 45px;
+    margin-left: 5px;
+}
+.home .home-header .info{
+    margin-right: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.home .home-header .info img{
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+.home .home-header .info img:hover{
+    opacity: 0.8;
+}
+.home .home-footer{
+    font-size: 8pt;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid var(--border-color);
+}
+.home .home-workspace{
+    display: grid;
+    grid-template-columns: 200px calc(100% - 200px);
+}
+.home .home-workspace .home-menus{
+    background: var(--primary-blue);
+    color: white;
+    overflow: auto;
+}
+.home .home-workspace .home-menus ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.home .home-workspace .home-menus ul li{
+    height: 40px;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    border-left: 5px solid transparent;
+}
+.home .home-workspace .home-menus ul li:hover{
+    border-left: 5px solid var(--background);
+    cursor: pointer;
+    background: var(--primary-color);
+}
+.home .home-workspace .home-menus ul li img{
+    height: 20px;
+    margin: 0 5px;
+}
+.home .home-workspace .home-menus ul li.active {
+    border-left: 5px solid var(--background);
+    background: var(--primary-color);
+}
+.home .home-workspace .home-content{
+    background: var(--background-secondary);
+    padding: 20px;
+    overflow: auto;
+}
+
+/* Admin Dashboard Styles */
+.admin-dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    max-width: 1200px;
+}
+
+.admin-section {
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.admin-section h3 {
+    margin: 0 0 15px 0;
+    color: var(--primary-blue);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.admin-input-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.admin-input-group input {
+    flex: 1;
+    height: 40px;
+    border: 1px solid var(--border-gray);
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.admin-input-group input:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.admin-input-group button {
+    height: 40px;
+    padding: 0 25px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.admin-input-group button:hover {
+    background: var(--primary-color);
+}
+
+.admin-input-group button:active {
+    transform: scale(0.98);
+}
+
+/* Role Mapping Section */
+.role-mapping {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.role-selector {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.role-selector select {
+    flex: 1;
+    height: 40px;
+    border: 1px solid var(--border-gray);
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 20px;
+    padding-right: 30px;
+}
+
+.role-selector select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.menu-checkboxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+    padding: 15px;
+    background: var(--background-secondary);
+    border-radius: 4px;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    user-select: none;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    accent-color: var(--primary-blue);
+}
+
+.add-mapping-btn {
+    align-self: flex-start;
+    height: 40px;
+    padding: 0 25px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.add-mapping-btn:hover {
+    background: var(--primary-color);
+}
+
+.add-mapping-btn:active {
+    transform: scale(0.98);
+}
+
+.content-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    font-size: 18px;
+    color: var(--text-gray);
+}
+
+/* Refactored Role Manager Styles */
+.content-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--primary-blue);
+    margin-bottom: 20px;
+}
+
+.roles-workspace {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.role-panel {
+    border: 1px solid var(--border-gray);
+    border-radius: 8px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.role-panel label {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: var(--primary-blue);
+    font-size: 14px;
+}
+
+.role-panel input,
+.role-panel select {
+    width: 100%;
+    height: 38px;
+    border: 1px solid var(--border-gray);
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-family: inherit;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+.role-panel input:focus,
+.role-panel select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.role-panel button {
+    width: 100%;
+    height: 38px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.role-panel button:hover {
+    background: var(--primary-color);
+}
+
+.role-panel button:active {
+    transform: scale(0.98);
+}
+
+.compact-panel {
+    max-width: 400px;
+}
+
+.menu-panel {
+    max-width: 400px;
+}
+
+.mapping-panel {
+    max-width: 600px;
+}
+
+.mapping-control {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.mapping-control label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: var(--primary-blue);
+    font-size: 14px;
+}
+
+.mapping-control select {
+    width: 100%;
+    height: 38px;
+    border: 1px solid var(--border-gray);
+    border-radius: 4px;
+    padding: 0 12px;
+    font-size: 14px;
+    font-family: inherit;
+    background: white;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    background-size: 18px;
+    padding-right: 35px;
+}
+
+.mapping-control select:focus {
+    outline: none;
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.1);
+}
+
+.mapping-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+    padding: 15px;
+    background: var(--background-secondary);
+    border-radius: 4px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border-gray);
+}
+
+.mapping-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    user-select: none;
+}
+
+.mapping-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: var(--primary-blue);
+}
+
+.mapping-add {
+    width: 100%;
+    height: 38px;
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.mapping-add:hover {
+    background: var(--primary-color);
+}
+
+.mapping-add:active {
+    transform: scale(0.98);
+}
